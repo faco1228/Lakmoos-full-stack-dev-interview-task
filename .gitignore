@@ -1,0 +1,4 @@
+.env
+node_modules/
+dist/
+lakmoos_fullstack_interview_task.pdf
